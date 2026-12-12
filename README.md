@@ -1,6 +1,6 @@
-# Erdős Problem #887, part (ii): proof from openai/math (Lean in progress)
+# Erdős Problem #887, part (ii): Lean proof from openai/math
 
-**Status (17:04 ET, 12 Dec 2026).** Paper proof below, checked by an independent AI reader. The Lean files (`Derivations.lean`, `Challenge.lean`, `Solution.lean`) are in build against openai/math commit 0a7d702 on Lean v4.35.0-rc2 with Mathlib `0653561`. The vendored openai/math files (`OAI/`) and the axiom check of `Erdos887.erdos_887.parts.ii` follow when the build passes.
+**Status (17:49 ET, 12 Dec 2026).** The Lean build passes against openai/math commit 0a7d702 on Lean v4.35.0-rc2 with Mathlib `0653561`: `Erdos887.erdos_887.parts.ii` depends only on `propext`, `Classical.choice` and `Quot.sound`. An independent AI reader checked a paper proof of the same statement from Theorem A of the same release; the Lean follows the route below. No human referee has reviewed the proof.
 
 **Result.** `Challenge.lean` states, and `Solution.lean` gives the Lean proof of, part (ii) of Erdős Problem 887 in its formal-conjectures form (`Erdos887.erdos_887.parts.ii`, commit 599cfdf): there is K such that, for every C > 0 and all large n, n has at most K divisors in (⌊√n⌋, ⌈√n + C·n^(1/4)⌉). Part (i) asks for the value of K and is not proved here.
 
